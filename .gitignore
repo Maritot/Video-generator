@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+.next/
+npm-debug.log*
+yarn-debug.log*
+
+# Environment & Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Generated Storage, Media & Databases
+storage/
+*.db
+*.sqlite
+*.sqlite3
+*.mp4
+*.webm
+*.avi
+*.wav
+*.mp3
+
+# Archive
+_archive_shortsai_v2/
+
+# Model Weights
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
+*.bin
+
+# Editor & OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
